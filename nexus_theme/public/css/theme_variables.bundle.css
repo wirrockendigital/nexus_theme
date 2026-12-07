@@ -552,6 +552,13 @@ html[data-app-theme] .btn svg {
   flex-shrink: 0;
 }
 
+/* Frappe 16 draws many buttons as .es-button instead of .btn. Without this
+   their icons keep the global (light) stroke and vanish on solid buttons. */
+html[data-app-theme] .es-button .icon,
+html[data-app-theme] .es-button svg {
+  --icon-stroke: currentColor;
+}
+
 html[data-app-theme] .btn:focus-visible,
 html[data-app-theme] button.btn:focus-visible {
   box-shadow: var(--theme-ring-strong);
